@@ -51,20 +51,12 @@ Expense-Tracker/
 1. Clone this repository.
 
 ```bash
-git clone https://github.com/your-username/Expense-Tracker.git
+https://github.com/khyati310308-ux/Decodelabs_expenses_tracker.py.git
 ```
 
 2. Open the project folder.
 
-```bash
-cd Expense-Tracker
-```
-
 3. Run the program.
-
-```bash
-python expense_tracker.py
-```
 
 ---
 
